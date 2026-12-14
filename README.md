@@ -1,10 +1,10 @@
 # Hi, I'm Matthew Campbell 👋
 
-**Founder of FabPlane · reverse engineer · conference speaker · Bangkok**
+**Founder of fabPlane · reverse engineer · conference speaker · Bangkok**
 
 I work at the messy edges of software and hardware: **distributed Go**, **firmware reverse engineering**, and **open robotics**.
 
-🚀 Currently building **[FabPlane](https://fabplane.com)**, AI tools for designing and prototyping printed circuit boards.  
+🚀 Currently building **[fabPlane](https://fabplane.com)**, AI tools for designing and prototyping printed circuit boards.  
 🌐 Personal site: **[hyperworks.nu](https://hyperworks.nu)**  
 🐦 X/Twitter: **[@kanwisher](https://twitter.com/kanwisher)**  
 ✉️ hyper@hyperworks.nu
@@ -15,7 +15,7 @@ I work at the messy edges of software and hardware: **distributed Go**, **firmwa
 
 | | |
 |:--|:--|
-| 🛠️ **FabPlane** | AI-assisted PCB design in KiCad and faster hardware prototyping |
+| 🛠️ **fabPlane** | AI-assisted PCB design in KiCad and faster hardware prototyping |
 | 🔌 **Hardware RE** | Sealed gadgets, light guns, cart dumpers, firmware |
 | ✍️ **Writing** | [Blog on hyperworks.nu](https://hyperworks.nu/blog/) |
 
@@ -68,6 +68,6 @@ Reverse engineering · firmware · robotics
 
 [![hyperworks.nu](https://img.shields.io/badge/site-hyperworks.nu-6ee7b7?style=for-the-badge&labelColor=0b0d10)](https://hyperworks.nu)
 [![@kanwisher](https://img.shields.io/badge/X-@kanwisher-1d9bf0?style=for-the-badge&labelColor=0b0d10)](https://twitter.com/kanwisher)
-[![FabPlane](https://img.shields.io/badge/FabPlane-PCB%20design-34d399?style=for-the-badge&labelColor=0b0d10)](https://fabplane.com)
+[![fabPlane](https://img.shields.io/badge/fabPlane-PCB%20design-34d399?style=for-the-badge&labelColor=0b0d10)](https://fabplane.com)
 
 *Every sealed appliance is a README waiting to be written.*
